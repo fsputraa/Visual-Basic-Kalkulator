@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Kalkulator by Fernando.S NIM 2021210069", "Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069.vbproj", "{075B82E5-8A39-4DD5-BA45-A74AF3D800FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{075B82E5-8A39-4DD5-BA45-A74AF3D800FC}.Debug|x86.ActiveCfg = Debug|x86
+		{075B82E5-8A39-4DD5-BA45-A74AF3D800FC}.Debug|x86.Build.0 = Debug|x86
+		{075B82E5-8A39-4DD5-BA45-A74AF3D800FC}.Release|x86.ActiveCfg = Release|x86
+		{075B82E5-8A39-4DD5-BA45-A74AF3D800FC}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

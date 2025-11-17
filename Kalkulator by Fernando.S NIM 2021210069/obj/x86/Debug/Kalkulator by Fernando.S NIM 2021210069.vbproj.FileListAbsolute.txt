@@ -1,0 +1,51 @@
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Form1.resources
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Resources.resources
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.vbproj.GenerateResource.Cache
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN Pak andi\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FILE NANDO\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Form1.resources
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Resources.resources
+D:\FILE NANDO\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.vbproj.GenerateResource.Cache
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Form1.resources
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Resources.resources
+D:\.KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\Kalkulator by Fernando.S NIM 2021210069\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.vbproj.GenerateResource.Cache
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Form1.resources
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Resources.resources
+D:\KULIAH\ALGORITMA PEMOGRAMAN\Pak Andi Christian\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.vbproj.GenerateResource.Cache
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\bin\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Form1.resources
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator_by_Fernando.S_NIM_2021210069.Resources.resources
+D:\FERNANDO SAPUTRA ( 2021210069 )\KALKULATOR by Nando\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.vbproj.GenerateResource.Cache
+D:\FERNANDO SAPUTRA ( 2021210069 )\5. KALKULATOR\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.exe
+D:\FERNANDO SAPUTRA ( 2021210069 )\5. KALKULATOR\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.xml
+D:\FERNANDO SAPUTRA ( 2021210069 )\5. KALKULATOR\Kalkulator by Fernando.S NIM 2021210069\obj\x86\Debug\Kalkulator by Fernando.S NIM 2021210069.pdb
